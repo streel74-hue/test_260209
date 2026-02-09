@@ -1,0 +1,7 @@
+{
+  "process_name": "모의_TEST",
+  "auto_start": true,
+  "debug_mode": true,
+  "history_data_range": "1개월",
+  "history_api_interval": 0.2
+}
